@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+    <title>Abdu,Aru,Katya</title>
+
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: hsl(233, 47%, 7%);
+            color: white;
+            display: flex;
+            justify-content: flex-start;
+            align-items: flex-end;
+            min-height: 100vh;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column-reverse;
+            justify-content: flex-end;
+            max-width: 550px;
+            background-color: hsl(244, 33%, 28%);
+            border-radius: 5px;
+            overflow: hidden;
+            height: 800px;
+        }
+
+        .image {
+            width: 100%;
+            height: 50%;
+            object-fit: cover;
+        }
+
+        .text {
+            padding: 40px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            height: 50%;
+        }
+
+        h1 {
+            font-size: 2em;
+            margin: 0 0 20px 0;
+        }
+
+        h1 span {
+            color: hsl(277, 64%, 61%);
+        }
+
+        p {
+            font-size: 1em;
+            line-height: 1.5;
+            margin: 0 0 30px 0;
+            color: hsla(0, 0%, 100%, 0.75);
+        }
+
+        .stats {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .stat {
+            text-align: center;
+
+        }
+
+        .stat h2 {
+            font-size: 1.5em;
+            margin: 0;
+            color: hsl(0, 0%, 100%);
+        }
+
+        .stat p {
+            margin: 5px 0 0 0;
+            font-size: 0.9em;
+        }
+
+        .mini {
+            color: grey;
+            font-size: smaller;
+        }
+
+        .last {
+            color: grey;
+            font-size: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <img src="./images/image-header-desktop.jpg" class="image" />
+        <div class="text">
+            <h1>Get <span>insights</span> that help your business grow.</h1>
+            <p class="mini">Discover the benefits of data analytics and make better decisions regarding revenue,
+                customer experience, and
+                overall efficiency.</p>
+            <div class="stats">
+                <div class="stat">
+                    <h2>10k+</h2>
+                    <p class="last">COMPANITES</p>
+                </div>
+                <div class="stat">
+                    <h2>314</h2>
+                    <p class="last">TEMPLATES</p>
+                </div>
+                <div class="stat">
+                    <h2>12M+</h2>
+                    <p class="last">QUERIES</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
